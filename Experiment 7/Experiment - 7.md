@@ -127,8 +127,7 @@ $$h_{ie} = \left.\frac{\Delta V_{be}}{\Delta i_b}\right|_{v_{ce}\,=\,constant} =
 $$h_{re} = \left.\frac{\Delta V_{be}}{\Delta V_{ce}}\right|_{i_b\,=\,constant} = \frac{V_{be2}-V_{be1}}{V_{ce2}-V_{ce1}}$$
 
 ## GRAPH (plotted from observed readings):
-
-<img width="800" alt="CE input and output characteristics" src="images/exp7_ce.png" />
+<img width="1650" height="720" alt="exp7_ce" src="https://github.com/user-attachments/assets/bbe813be-b8b3-4715-9a85-eee5fa3c42ab" />
 
 ## CALCULATION (from the observed readings):
 
